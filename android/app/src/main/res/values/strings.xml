@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ATY-Go</string>
+    <string name="accessibility_service_label">ATY-Go 手机远程操控服务</string>
+    <string name="accessibility_service_desc">允许已配对的本机 Antigravity 桌面端通过无障碍读取屏幕结构、原生截图并执行点击/滑动/输入操作；可随时通过悬浮急停按钮一键终止。</string>
+    <string name="notification_listener_label">ATY-Go 通知摘要读取</string>
+</resources>

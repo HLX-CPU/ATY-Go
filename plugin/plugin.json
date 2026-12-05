@@ -1,0 +1,12 @@
+{
+  "name": "aty-go",
+  "displayName": "ATY-Go 手机远控与桌面互联",
+  "version": "3.8.0",
+  "description": "连接安卓客户端 ATY-Go 与本机桌面端 Antigravity / Codex：手机双向收发桌面会话、浏览项目文件与配额仪表盘；桌面端通过无障碍 UI 树、Android 13+ 无障碍输入法、端侧离线中英文 OCR、后台虚拟屏及分 App 安全护栏操控手机。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查 ATY-Go 桌面网关和手机在线状态，并生成一次性扫码配对二维码",
+    "看看我手机当前屏幕内容，帮我打开设置并查看电量情况",
+    "配置 ATY-Go 的跨网穿透地址，让我用手机流量也能连回电脑"
+  ]
+}

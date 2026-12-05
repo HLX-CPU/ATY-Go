@@ -1,0 +1,12 @@
+{
+  "display_name": "ATY-Go 桌面互联服务",
+  "description": "运行 ATY-Go 本地网关并挂载官方 agentapi，使安卓手机端能够查看、创建并向桌面现有 Antigravity / Codex 会话续发消息，同时转发 AI 操控手机指令。",
+  "command": "{{ATY_GO_ROOT}}\\.venv\\Scripts\\python.exe",
+  "args": [
+    "-u",
+    "-X",
+    "utf8",
+    "{{ATY_GO_ROOT}}\\hub\\main.py"
+  ],
+  "restart_policy": "always"
+}

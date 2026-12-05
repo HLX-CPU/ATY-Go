@@ -1,0 +1,49 @@
+# Runtime state, secrets, DBs, logs, uploads, keystores, binaries
+runtime/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.log
+*.token
+*.key
+*.pem
+*.jks
+*.keystore
+.env
+.env.*
+
+# Local private extensions (optional local hooks not part of OSS release)
+hub/hlc_pc_proxy.py
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts & release APKs (distributed via GitHub Releases)
+dist/
+*.apk
+*.aab
+
+# Android / Gradle
+android/local.properties
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/.idea/
+android/*.iml
+android/captures/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

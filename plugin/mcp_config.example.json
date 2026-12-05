@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "core": {
+      "command": "{{ATY_GO_ROOT}}\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-u",
+        "-X",
+        "utf8",
+        "{{ATY_GO_ROOT}}\\mcp_server\\server.py"
+      ]
+    }
+  }
+}
